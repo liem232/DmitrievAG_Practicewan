@@ -1,0 +1,11 @@
+.footer {
+    height: 20%;
+    width: 80%;
+    background-color: #ffbdad;
+    border: 3px solid #DD0012;
+    padding: 5px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}

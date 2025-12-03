@@ -1,0 +1,12 @@
+.article {
+    padding: 5px;
+    width: 70%;
+    background-color: #dddddd;
+    border: 2px solid #000000;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: 200%;
+    font-weight: 200;
+    font-size: large;
+}

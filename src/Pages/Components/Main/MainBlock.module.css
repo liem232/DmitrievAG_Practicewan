@@ -1,0 +1,17 @@
+main{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    height: 40%;
+    padding: 5px;
+
+    background-color: #ffbdad;
+    border: 3px solid #ff051a;
+}
+
+main > div{
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    width: 80%;
+}
